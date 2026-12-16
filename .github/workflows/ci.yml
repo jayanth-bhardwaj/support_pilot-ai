@@ -1,0 +1,106 @@
+name: SupportPilot AI CI
+
+on:
+  push:
+    branches:
+      - main
+      - master
+  pull_request:
+
+jobs:
+  test-and-build:
+    runs-on: ubuntu-latest
+
+    services:
+      postgres:
+        image: pgvector/pgvector:pg16
+        env:
+          POSTGRES_USER: supportpilot
+          POSTGRES_PASSWORD: supportpilot
+          POSTGRES_DB: supportpilot
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U supportpilot -d supportpilot"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+
+      redis:
+        image: redis:7-alpine
+        ports:
+          - 6379:6379
+        options: >-
+          --health-cmd "redis-cli ping"
+          --health-interval 5s
+          --health-timeout 3s
+          --health-retries 10
+
+    env:
+      APP_ENV: test
+      DATABASE_URL: postgresql+asyncpg://supportpilot:supportpilot@localhost:5432/supportpilot
+      POSTGRES_USER: supportpilot
+      POSTGRES_PASSWORD: supportpilot
+      POSTGRES_DB: supportpilot
+      REDIS_URL: redis://localhost:6379/0
+      INGESTION_QUEUE_KEY: supportpilot:ingestion_queue
+      JWT_SECRET_KEY: ci-test-jwt-secret-key-min-32-characters
+      JWT_ALGORITHM: HS256
+      ACCESS_TOKEN_EXPIRE_MINUTES: 60
+      UPLOAD_DIR: ./data/uploads
+      EMBEDDING_MODEL_ID: BAAI/bge-small-en-v1.5
+      RAG_SIMILARITY_THRESHOLD: "0.38"
+      RAG_TOP_K: "5"
+      CHUNK_SIZE: "500"
+      CHUNK_OVERLAP: "80"
+      LLM_PROVIDER: hf
+      HF_MODEL_ID: Qwen/Qwen2.5-0.5B-Instruct
+      HF_DEVICE: cpu
+      HF_MAX_NEW_TOKENS: "256"
+      NLI_MODEL_ID: cross-encoder/nli-deberta-v3-small
+      VITE_API_BASE_URL: /api
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Set up Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+          cache-dependency-path: "ui/package-lock.json"
+
+      - name: Install Python dependencies
+        run: |
+          cd "$GITHUB_WORKSPACE"
+          python -m pip install --upgrade pip
+          pip install -e ".[dev]"
+
+      - name: Validate Docker Compose configuration
+        run: |
+          cd "$GITHUB_WORKSPACE"
+          docker compose config --quiet
+
+      - name: Build Web UI
+        run: |
+          cd "$GITHUB_WORKSPACE/ui"
+          npm ci
+          npm run build
+
+      - name: Run Alembic database migrations
+        run: |
+          cd "$GITHUB_WORKSPACE"
+          mkdir -p "$GITHUB_WORKSPACE/data/uploads"
+          alembic upgrade head
+
+      - name: Run full pytest suite against PostgreSQL, Redis, and local HF models
+        run: |
+          cd "$GITHUB_WORKSPACE"
+          python -m pytest "tests" -v

@@ -1,0 +1,1389 @@
+{
+  "corpus_dir": "evaluation/data/kb_corpus",
+  "qa_file": "evaluation/data/rag_eval_qa.jsonl",
+  "corpus_documents": 7,
+  "corpus_chunks": 59,
+  "total_queries": 64,
+  "in_scope_count": 54,
+  "in_scope_answered_count": 38,
+  "out_of_scope_count": 10,
+  "out_of_scope_refused_count": 10,
+  "embedding_model": "BAAI/bge-small-en-v1.5",
+  "llm_provider": "hf",
+  "llm_model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "nli_model": "cross-encoder/nli-deberta-v3-small",
+  "recall_at_5": 1.0,
+  "precision_at_5": 0.7,
+  "mrr": 1.0,
+  "in_scope_answered_rate": 0.7037,
+  "citation_accuracy": 1.0,
+  "faithfulness": 0.7659,
+  "out_of_scope_refusal_rate": 1.0,
+  "avg_latency_ms": 19698.91,
+  "p95_latency_ms": 45290.84,
+  "metrics": {
+    "recall_at_5": 1.0,
+    "precision_at_5": 0.7,
+    "mrr": 1.0,
+    "in_scope_answered_rate": 0.7037,
+    "citation_accuracy": 1.0,
+    "faithfulness": 0.7659,
+    "out_of_scope_refusal_rate": 1.0,
+    "avg_latency_ms": 19698.91,
+    "p95_latency_ms": 45290.84
+  },
+  "per_query_results": [
+    {
+      "id": "qa-001",
+      "in_scope": true,
+      "expected_doc": "billing_and_refunds.md",
+      "retrieved_docs": [
+        "billing_and_refunds.md",
+        "sla_and_incident_response.md",
+        "data_privacy_gdpr_exports.md",
+        "data_privacy_gdpr_exports.md",
+        "billing_and_refunds.md"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 0.4,
+      "mrr": 1.0,
+      "refused": false,
+      "cited_docs": [
+        "billing_and_refunds.md",
+        "sla_and_incident_response.md"
+      ],
+      "citation_hit": true,
+      "faithfulness": 0.4348,
+      "latency_ms": 39584.38
+    },
+    {
+      "id": "qa-002",
+      "in_scope": true,
+      "expected_doc": "billing_and_refunds.md",
+      "retrieved_docs": [
+        "billing_and_refunds.md",
+        "billing_and_refunds.md",
+        "sla_and_incident_response.md",
+        "sla_and_incident_response.md",
+        "billing_and_refunds.md"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 0.6,
+      "mrr": 1.0,
+      "refused": true,
+      "cited_docs": [],
+      "citation_hit": false,
+      "faithfulness": null,
+      "latency_ms": 24735.41
+    },
+    {
+      "id": "qa-003",
+      "in_scope": true,
+      "expected_doc": "billing_and_refunds.md",
+      "retrieved_docs": [
+        "billing_and_refunds.md",
+        "billing_and_refunds.md",
+        "api_rate_limits_webhooks.md",
+        "billing_and_refunds.md",
+        "workspace_roles_rbac.md"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 0.6,
+      "mrr": 1.0,
+      "refused": false,
+      "cited_docs": [
+        "billing_and_refunds.md",
+        "billing_and_refunds.md",
+        "api_rate_limits_webhooks.md"
+      ],
+      "citation_hit": true,
+      "faithfulness": 0.9138,
+      "latency_ms": 29916.25
+    },
+    {
+      "id": "qa-004",
+      "in_scope": true,
+      "expected_doc": "billing_and_refunds.md",
+      "retrieved_docs": [
+        "billing_and_refunds.md",
+        "sla_and_incident_response.md",
+        "billing_and_refunds.md",
+        "billing_and_refunds.md",
+        "billing_and_refunds.md"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 0.8,
+      "mrr": 1.0,
+      "refused": false,
+      "cited_docs": [
+        "billing_and_refunds.md"
+      ],
+      "citation_hit": true,
+      "faithfulness": 0.9963,
+      "latency_ms": 8197.46
+    },
+    {
+      "id": "qa-005",
+      "in_scope": true,
+      "expected_doc": "billing_and_refunds.md",
+      "retrieved_docs": [
+        "billing_and_refunds.md",
+        "billing_and_refunds.md",
+        "billing_and_refunds.md",
+        "billing_and_refunds.md",
+        "sla_and_incident_response.md"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 0.8,
+      "mrr": 1.0,
+      "refused": true,
+      "cited_docs": [],
+      "citation_hit": false,
+      "faithfulness": null,
+      "latency_ms": 12031.72
+    },
+    {
+      "id": "qa-006",
+      "in_scope": false,
+      "expected_doc": null,
+      "refused": true,
+      "cited_docs": [],
+      "latency_ms": 6511.35
+    },
+    {
+      "id": "qa-007",
+      "in_scope": true,
+      "expected_doc": "billing_and_refunds.md",
+      "retrieved_docs": [
+        "billing_and_refunds.md",
+        "billing_and_refunds.md",
+        "data_privacy_gdpr_exports.md",
+        "data_privacy_gdpr_exports.md",
+        "billing_and_refunds.md"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 0.6,
+      "mrr": 1.0,
+      "refused": false,
+      "cited_docs": [
+        "billing_and_refunds.md",
+        "billing_and_refunds.md",
+        "data_privacy_gdpr_exports.md",
+        "data_privacy_gdpr_exports.md"
+      ],
+      "citation_hit": true,
+      "faithfulness": 0.9935,
+      "latency_ms": 11938.62
+    },
+    {
+      "id": "qa-008",
+      "in_scope": true,
+      "expected_doc": "billing_and_refunds.md",
+      "retrieved_docs": [
+        "billing_and_refunds.md",
+        "billing_and_refunds.md",
+        "billing_and_refunds.md",
+        "billing_and_refunds.md",
+        "billing_and_refunds.md"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr": 1.0,
+      "refused": false,
+      "cited_docs": [
+        "billing_and_refunds.md",
+        "billing_and_refunds.md",
+        "billing_and_refunds.md",
+        "billing_and_refunds.md",
+        "billing_and_refunds.md"
+      ],
+      "citation_hit": true,
+      "faithfulness": 0.9965,
+      "latency_ms": 11216.59
+    },
+    {
+      "id": "qa-009",
+      "in_scope": true,
+      "expected_doc": "enterprise_sso_saml.md",
+      "retrieved_docs": [
+        "enterprise_sso_saml.md",
+        "enterprise_sso_saml.md",
+        "enterprise_sso_saml.md",
+        "enterprise_sso_saml.md",
+        "enterprise_sso_saml.md"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr": 1.0,
+      "refused": false,
+      "cited_docs": [
+        "enterprise_sso_saml.md",
+        "enterprise_sso_saml.md",
+        "enterprise_sso_saml.md",
+        "enterprise_sso_saml.md"
+      ],
+      "citation_hit": true,
+      "faithfulness": 0.3589,
+      "latency_ms": 26258.35
+    },
+    {
+      "id": "qa-010",
+      "in_scope": true,
+      "expected_doc": "enterprise_sso_saml.md",
+      "retrieved_docs": [
+        "enterprise_sso_saml.md",
+        "enterprise_sso_saml.md",
+        "enterprise_sso_saml.md",
+        "enterprise_sso_saml.md",
+        "data_privacy_gdpr_exports.md"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 0.8,
+      "mrr": 1.0,
+      "refused": false,
+      "cited_docs": [
+        "enterprise_sso_saml.md",
+        "enterprise_sso_saml.md",
+        "enterprise_sso_saml.md",
+        "enterprise_sso_saml.md",
+        "data_privacy_gdpr_exports.md"
+      ],
+      "citation_hit": true,
+      "faithfulness": 0.9919,
+      "latency_ms": 28066.96
+    },
+    {
+      "id": "qa-011",
+      "in_scope": true,
+      "expected_doc": "enterprise_sso_saml.md",
+      "retrieved_docs": [
+        "enterprise_sso_saml.md",
+        "enterprise_sso_saml.md",
+        "enterprise_sso_saml.md",
+        "data_privacy_gdpr_exports.md",
+        "sla_and_incident_response.md"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 0.6,
+      "mrr": 1.0,
+      "refused": true,
+      "cited_docs": [],
+      "citation_hit": false,
+      "faithfulness": null,
+      "latency_ms": 16289.67
+    },
+    {
+      "id": "qa-012",
+      "in_scope": false,
+      "expected_doc": null,
+      "refused": true,
+      "cited_docs": [],
+      "latency_ms": 5851.67
+    },
+    {
+      "id": "qa-013",
+      "in_scope": true,
+      "expected_doc": "enterprise_sso_saml.md",
+      "retrieved_docs": [
+        "enterprise_sso_saml.md",
+        "enterprise_sso_saml.md",
+        "enterprise_sso_saml.md",
+        "workspace_roles_rbac.md",
+        "enterprise_sso_saml.md"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 0.8,
+      "mrr": 1.0,
+      "refused": false,
+      "cited_docs": [
+        "enterprise_sso_saml.md",
+        "enterprise_sso_saml.md",
+        "enterprise_sso_saml.md",
+        "workspace_roles_rbac.md",
+        "enterprise_sso_saml.md"
+      ],
+      "citation_hit": true,
+      "faithfulness": 0.9763,
+      "latency_ms": 28467.46
+    },
+    {
+      "id": "qa-014",
+      "in_scope": true,
+      "expected_doc": "enterprise_sso_saml.md",
+      "retrieved_docs": [
+        "enterprise_sso_saml.md",
+        "enterprise_sso_saml.md",
+        "api_rate_limits_webhooks.md",
+        "enterprise_sso_saml.md",
+        "enterprise_sso_saml.md"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 0.8,
+      "mrr": 1.0,
+      "refused": false,
+      "cited_docs": [
+        "enterprise_sso_saml.md",
+        "enterprise_sso_saml.md",
+        "api_rate_limits_webhooks.md",
+        "enterprise_sso_saml.md",
+        "enterprise_sso_saml.md"
+      ],
+      "citation_hit": true,
+      "faithfulness": 0.8031,
+      "latency_ms": 43922.79
+    },
+    {
+      "id": "qa-015",
+      "in_scope": true,
+      "expected_doc": "enterprise_sso_saml.md",
+      "retrieved_docs": [
+        "enterprise_sso_saml.md",
+        "enterprise_sso_saml.md",
+        "enterprise_sso_saml.md",
+        "enterprise_sso_saml.md",
+        "sla_and_incident_response.md"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 0.8,
+      "mrr": 1.0,
+      "refused": false,
+      "cited_docs": [
+        "enterprise_sso_saml.md",
+        "enterprise_sso_saml.md",
+        "enterprise_sso_saml.md",
+        "enterprise_sso_saml.md",
+        "sla_and_incident_response.md"
+      ],
+      "citation_hit": true,
+      "faithfulness": 0.6586,
+      "latency_ms": 83504.15
+    },
+    {
+      "id": "qa-016",
+      "in_scope": true,
+      "expected_doc": "enterprise_sso_saml.md",
+      "retrieved_docs": [
+        "enterprise_sso_saml.md",
+        "enterprise_sso_saml.md",
+        "enterprise_sso_saml.md",
+        "enterprise_sso_saml.md",
+        "workspace_roles_rbac.md"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 0.8,
+      "mrr": 1.0,
+      "refused": false,
+      "cited_docs": [
+        "enterprise_sso_saml.md",
+        "enterprise_sso_saml.md",
+        "enterprise_sso_saml.md",
+        "enterprise_sso_saml.md",
+        "workspace_roles_rbac.md"
+      ],
+      "citation_hit": true,
+      "faithfulness": 0.9955,
+      "latency_ms": 13537.85
+    },
+    {
+      "id": "qa-017",
+      "in_scope": true,
+      "expected_doc": "api_rate_limits_webhooks.md",
+      "retrieved_docs": [
+        "api_rate_limits_webhooks.md",
+        "billing_and_refunds.md",
+        "api_rate_limits_webhooks.md",
+        "sla_and_incident_response.md",
+        "api_rate_limits_webhooks.md"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 0.6,
+      "mrr": 1.0,
+      "refused": false,
+      "cited_docs": [
+        "api_rate_limits_webhooks.md",
+        "billing_and_refunds.md",
+        "api_rate_limits_webhooks.md",
+        "sla_and_incident_response.md"
+      ],
+      "citation_hit": true,
+      "faithfulness": 0.8338,
+      "latency_ms": 38917.08
+    },
+    {
+      "id": "qa-018",
+      "in_scope": false,
+      "expected_doc": null,
+      "refused": true,
+      "cited_docs": [],
+      "latency_ms": 8058.96
+    },
+    {
+      "id": "qa-019",
+      "in_scope": true,
+      "expected_doc": "api_rate_limits_webhooks.md",
+      "retrieved_docs": [
+        "api_rate_limits_webhooks.md",
+        "troubleshooting_and_exports.md",
+        "troubleshooting_and_exports.md",
+        "api_rate_limits_webhooks.md",
+        "api_rate_limits_webhooks.md"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 0.6,
+      "mrr": 1.0,
+      "refused": false,
+      "cited_docs": [
+        "api_rate_limits_webhooks.md",
+        "troubleshooting_and_exports.md",
+        "troubleshooting_and_exports.md",
+        "api_rate_limits_webhooks.md",
+        "api_rate_limits_webhooks.md"
+      ],
+      "citation_hit": true,
+      "faithfulness": 0.9984,
+      "latency_ms": 12106.52
+    },
+    {
+      "id": "qa-020",
+      "in_scope": true,
+      "expected_doc": "api_rate_limits_webhooks.md",
+      "retrieved_docs": [
+        "api_rate_limits_webhooks.md",
+        "api_rate_limits_webhooks.md",
+        "api_rate_limits_webhooks.md",
+        "api_rate_limits_webhooks.md",
+        "troubleshooting_and_exports.md"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 0.8,
+      "mrr": 1.0,
+      "refused": false,
+      "cited_docs": [
+        "api_rate_limits_webhooks.md",
+        "api_rate_limits_webhooks.md",
+        "api_rate_limits_webhooks.md",
+        "api_rate_limits_webhooks.md",
+        "troubleshooting_and_exports.md"
+      ],
+      "citation_hit": true,
+      "faithfulness": 0.9672,
+      "latency_ms": 10998.04
+    },
+    {
+      "id": "qa-021",
+      "in_scope": true,
+      "expected_doc": "api_rate_limits_webhooks.md",
+      "retrieved_docs": [
+        "api_rate_limits_webhooks.md",
+        "api_rate_limits_webhooks.md",
+        "data_privacy_gdpr_exports.md",
+        "enterprise_sso_saml.md",
+        "data_privacy_gdpr_exports.md"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 0.4,
+      "mrr": 1.0,
+      "refused": false,
+      "cited_docs": [
+        "api_rate_limits_webhooks.md",
+        "api_rate_limits_webhooks.md",
+        "data_privacy_gdpr_exports.md"
+      ],
+      "citation_hit": true,
+      "faithfulness": 0.5754,
+      "latency_ms": 41310.42
+    },
+    {
+      "id": "qa-022",
+      "in_scope": true,
+      "expected_doc": "api_rate_limits_webhooks.md",
+      "retrieved_docs": [
+        "api_rate_limits_webhooks.md",
+        "api_rate_limits_webhooks.md",
+        "api_rate_limits_webhooks.md",
+        "billing_and_refunds.md",
+        "api_rate_limits_webhooks.md"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 0.8,
+      "mrr": 1.0,
+      "refused": false,
+      "cited_docs": [
+        "api_rate_limits_webhooks.md",
+        "api_rate_limits_webhooks.md",
+        "api_rate_limits_webhooks.md"
+      ],
+      "citation_hit": true,
+      "faithfulness": 0.9957,
+      "latency_ms": 9780.28
+    },
+    {
+      "id": "qa-023",
+      "in_scope": true,
+      "expected_doc": "api_rate_limits_webhooks.md",
+      "retrieved_docs": [
+        "api_rate_limits_webhooks.md",
+        "enterprise_sso_saml.md",
+        "api_rate_limits_webhooks.md",
+        "data_privacy_gdpr_exports.md",
+        "api_rate_limits_webhooks.md"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 0.6,
+      "mrr": 1.0,
+      "refused": false,
+      "cited_docs": [
+        "api_rate_limits_webhooks.md",
+        "enterprise_sso_saml.md",
+        "api_rate_limits_webhooks.md",
+        "data_privacy_gdpr_exports.md",
+        "api_rate_limits_webhooks.md"
+      ],
+      "citation_hit": true,
+      "faithfulness": 0.953,
+      "latency_ms": 17200.02
+    },
+    {
+      "id": "qa-024",
+      "in_scope": false,
+      "expected_doc": null,
+      "refused": true,
+      "cited_docs": [],
+      "latency_ms": 4896.26
+    },
+    {
+      "id": "qa-025",
+      "in_scope": true,
+      "expected_doc": "api_rate_limits_webhooks.md",
+      "retrieved_docs": [
+        "api_rate_limits_webhooks.md",
+        "data_privacy_gdpr_exports.md",
+        "enterprise_sso_saml.md",
+        "data_privacy_gdpr_exports.md",
+        "sla_and_incident_response.md"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 0.2,
+      "mrr": 1.0,
+      "refused": false,
+      "cited_docs": [
+        "api_rate_limits_webhooks.md",
+        "data_privacy_gdpr_exports.md",
+        "enterprise_sso_saml.md",
+        "data_privacy_gdpr_exports.md",
+        "sla_and_incident_response.md"
+      ],
+      "citation_hit": true,
+      "faithfulness": 0.9761,
+      "latency_ms": 12415.11
+    },
+    {
+      "id": "qa-026",
+      "in_scope": true,
+      "expected_doc": "sla_and_incident_response.md",
+      "retrieved_docs": [
+        "sla_and_incident_response.md",
+        "sla_and_incident_response.md",
+        "sla_and_incident_response.md",
+        "billing_and_refunds.md",
+        "api_rate_limits_webhooks.md"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 0.6,
+      "mrr": 1.0,
+      "refused": false,
+      "cited_docs": [
+        "sla_and_incident_response.md",
+        "sla_and_incident_response.md",
+        "sla_and_incident_response.md",
+        "billing_and_refunds.md"
+      ],
+      "citation_hit": true,
+      "faithfulness": 0.8708,
+      "latency_ms": 27977.0
+    },
+    {
+      "id": "qa-027",
+      "in_scope": true,
+      "expected_doc": "sla_and_incident_response.md",
+      "retrieved_docs": [
+        "sla_and_incident_response.md",
+        "sla_and_incident_response.md",
+        "sla_and_incident_response.md",
+        "sla_and_incident_response.md",
+        "api_rate_limits_webhooks.md"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 0.8,
+      "mrr": 1.0,
+      "refused": true,
+      "cited_docs": [],
+      "citation_hit": false,
+      "faithfulness": null,
+      "latency_ms": 12804.04
+    },
+    {
+      "id": "qa-028",
+      "in_scope": true,
+      "expected_doc": "sla_and_incident_response.md",
+      "retrieved_docs": [
+        "sla_and_incident_response.md",
+        "sla_and_incident_response.md",
+        "sla_and_incident_response.md",
+        "sla_and_incident_response.md",
+        "api_rate_limits_webhooks.md"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 0.8,
+      "mrr": 1.0,
+      "refused": false,
+      "cited_docs": [
+        "sla_and_incident_response.md",
+        "sla_and_incident_response.md",
+        "sla_and_incident_response.md",
+        "sla_and_incident_response.md"
+      ],
+      "citation_hit": true,
+      "faithfulness": 0.9896,
+      "latency_ms": 17116.59
+    },
+    {
+      "id": "qa-029",
+      "in_scope": true,
+      "expected_doc": "sla_and_incident_response.md",
+      "retrieved_docs": [
+        "sla_and_incident_response.md",
+        "sla_and_incident_response.md",
+        "sla_and_incident_response.md",
+        "sla_and_incident_response.md",
+        "sla_and_incident_response.md"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr": 1.0,
+      "refused": true,
+      "cited_docs": [],
+      "citation_hit": false,
+      "faithfulness": null,
+      "latency_ms": 30678.44
+    },
+    {
+      "id": "qa-030",
+      "in_scope": false,
+      "expected_doc": null,
+      "refused": true,
+      "cited_docs": [],
+      "latency_ms": 5611.93
+    },
+    {
+      "id": "qa-031",
+      "in_scope": true,
+      "expected_doc": "sla_and_incident_response.md",
+      "retrieved_docs": [
+        "sla_and_incident_response.md",
+        "sla_and_incident_response.md",
+        "api_rate_limits_webhooks.md",
+        "sla_and_incident_response.md",
+        "sla_and_incident_response.md"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 0.8,
+      "mrr": 1.0,
+      "refused": true,
+      "cited_docs": [],
+      "citation_hit": false,
+      "faithfulness": null,
+      "latency_ms": 9277.99
+    },
+    {
+      "id": "qa-032",
+      "in_scope": true,
+      "expected_doc": "sla_and_incident_response.md",
+      "retrieved_docs": [
+        "sla_and_incident_response.md",
+        "sla_and_incident_response.md",
+        "sla_and_incident_response.md",
+        "sla_and_incident_response.md",
+        "api_rate_limits_webhooks.md"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 0.8,
+      "mrr": 1.0,
+      "refused": true,
+      "cited_docs": [],
+      "citation_hit": false,
+      "faithfulness": null,
+      "latency_ms": 13175.15
+    },
+    {
+      "id": "qa-033",
+      "in_scope": true,
+      "expected_doc": "data_privacy_gdpr_exports.md",
+      "retrieved_docs": [
+        "data_privacy_gdpr_exports.md",
+        "data_privacy_gdpr_exports.md",
+        "data_privacy_gdpr_exports.md",
+        "enterprise_sso_saml.md",
+        "enterprise_sso_saml.md"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 0.6,
+      "mrr": 1.0,
+      "refused": false,
+      "cited_docs": [
+        "data_privacy_gdpr_exports.md",
+        "data_privacy_gdpr_exports.md",
+        "data_privacy_gdpr_exports.md",
+        "enterprise_sso_saml.md",
+        "enterprise_sso_saml.md"
+      ],
+      "citation_hit": true,
+      "faithfulness": 0.9926,
+      "latency_ms": 12694.48
+    },
+    {
+      "id": "qa-034",
+      "in_scope": true,
+      "expected_doc": "data_privacy_gdpr_exports.md",
+      "retrieved_docs": [
+        "data_privacy_gdpr_exports.md",
+        "data_privacy_gdpr_exports.md",
+        "data_privacy_gdpr_exports.md",
+        "enterprise_sso_saml.md",
+        "sla_and_incident_response.md"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 0.6,
+      "mrr": 1.0,
+      "refused": false,
+      "cited_docs": [
+        "data_privacy_gdpr_exports.md",
+        "data_privacy_gdpr_exports.md",
+        "data_privacy_gdpr_exports.md",
+        "enterprise_sso_saml.md",
+        "sla_and_incident_response.md"
+      ],
+      "citation_hit": true,
+      "faithfulness": 0.9066,
+      "latency_ms": 36331.24
+    },
+    {
+      "id": "qa-035",
+      "in_scope": true,
+      "expected_doc": "data_privacy_gdpr_exports.md",
+      "retrieved_docs": [
+        "data_privacy_gdpr_exports.md",
+        "data_privacy_gdpr_exports.md",
+        "troubleshooting_and_exports.md",
+        "data_privacy_gdpr_exports.md",
+        "sla_and_incident_response.md"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 0.6,
+      "mrr": 1.0,
+      "refused": false,
+      "cited_docs": [
+        "data_privacy_gdpr_exports.md",
+        "data_privacy_gdpr_exports.md",
+        "troubleshooting_and_exports.md",
+        "data_privacy_gdpr_exports.md",
+        "sla_and_incident_response.md"
+      ],
+      "citation_hit": true,
+      "faithfulness": 0.7624,
+      "latency_ms": 12961.73
+    },
+    {
+      "id": "qa-036",
+      "in_scope": false,
+      "expected_doc": null,
+      "refused": true,
+      "cited_docs": [],
+      "latency_ms": 14727.52
+    },
+    {
+      "id": "qa-037",
+      "in_scope": true,
+      "expected_doc": "data_privacy_gdpr_exports.md",
+      "retrieved_docs": [
+        "data_privacy_gdpr_exports.md",
+        "data_privacy_gdpr_exports.md",
+        "data_privacy_gdpr_exports.md",
+        "data_privacy_gdpr_exports.md",
+        "data_privacy_gdpr_exports.md"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr": 1.0,
+      "refused": true,
+      "cited_docs": [],
+      "citation_hit": false,
+      "faithfulness": null,
+      "latency_ms": 14466.7
+    },
+    {
+      "id": "qa-038",
+      "in_scope": true,
+      "expected_doc": "data_privacy_gdpr_exports.md",
+      "retrieved_docs": [
+        "data_privacy_gdpr_exports.md",
+        "data_privacy_gdpr_exports.md",
+        "troubleshooting_and_exports.md",
+        "data_privacy_gdpr_exports.md",
+        "troubleshooting_and_exports.md"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 0.6,
+      "mrr": 1.0,
+      "refused": false,
+      "cited_docs": [
+        "data_privacy_gdpr_exports.md"
+      ],
+      "citation_hit": true,
+      "faithfulness": 0.214,
+      "latency_ms": 3047.7
+    },
+    {
+      "id": "qa-039",
+      "in_scope": true,
+      "expected_doc": "data_privacy_gdpr_exports.md",
+      "retrieved_docs": [
+        "data_privacy_gdpr_exports.md",
+        "workspace_roles_rbac.md",
+        "workspace_roles_rbac.md",
+        "data_privacy_gdpr_exports.md",
+        "data_privacy_gdpr_exports.md"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 0.6,
+      "mrr": 1.0,
+      "refused": true,
+      "cited_docs": [],
+      "citation_hit": false,
+      "faithfulness": null,
+      "latency_ms": 12057.0
+    },
+    {
+      "id": "qa-040",
+      "in_scope": true,
+      "expected_doc": "data_privacy_gdpr_exports.md",
+      "retrieved_docs": [
+        "data_privacy_gdpr_exports.md",
+        "enterprise_sso_saml.md",
+        "enterprise_sso_saml.md",
+        "data_privacy_gdpr_exports.md",
+        "sla_and_incident_response.md"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 0.4,
+      "mrr": 1.0,
+      "refused": false,
+      "cited_docs": [
+        "data_privacy_gdpr_exports.md",
+        "enterprise_sso_saml.md",
+        "enterprise_sso_saml.md",
+        "data_privacy_gdpr_exports.md",
+        "sla_and_incident_response.md"
+      ],
+      "citation_hit": true,
+      "faithfulness": 0.3195,
+      "latency_ms": 15387.99
+    },
+    {
+      "id": "qa-041",
+      "in_scope": true,
+      "expected_doc": "workspace_roles_rbac.md",
+      "retrieved_docs": [
+        "workspace_roles_rbac.md",
+        "data_privacy_gdpr_exports.md",
+        "enterprise_sso_saml.md",
+        "data_privacy_gdpr_exports.md",
+        "workspace_roles_rbac.md"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 0.4,
+      "mrr": 1.0,
+      "refused": false,
+      "cited_docs": [
+        "workspace_roles_rbac.md",
+        "data_privacy_gdpr_exports.md",
+        "enterprise_sso_saml.md",
+        "data_privacy_gdpr_exports.md",
+        "workspace_roles_rbac.md"
+      ],
+      "citation_hit": true,
+      "faithfulness": 0.9934,
+      "latency_ms": 18390.3
+    },
+    {
+      "id": "qa-042",
+      "in_scope": false,
+      "expected_doc": null,
+      "refused": true,
+      "cited_docs": [],
+      "latency_ms": 5193.33
+    },
+    {
+      "id": "qa-043",
+      "in_scope": true,
+      "expected_doc": "workspace_roles_rbac.md",
+      "retrieved_docs": [
+        "workspace_roles_rbac.md",
+        "workspace_roles_rbac.md",
+        "workspace_roles_rbac.md",
+        "workspace_roles_rbac.md",
+        "data_privacy_gdpr_exports.md"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 0.8,
+      "mrr": 1.0,
+      "refused": false,
+      "cited_docs": [
+        "workspace_roles_rbac.md",
+        "workspace_roles_rbac.md",
+        "workspace_roles_rbac.md",
+        "workspace_roles_rbac.md",
+        "data_privacy_gdpr_exports.md"
+      ],
+      "citation_hit": true,
+      "faithfulness": 0.9399,
+      "latency_ms": 33902.2
+    },
+    {
+      "id": "qa-044",
+      "in_scope": true,
+      "expected_doc": "workspace_roles_rbac.md",
+      "retrieved_docs": [
+        "workspace_roles_rbac.md",
+        "workspace_roles_rbac.md",
+        "workspace_roles_rbac.md",
+        "workspace_roles_rbac.md",
+        "workspace_roles_rbac.md"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr": 1.0,
+      "refused": true,
+      "cited_docs": [],
+      "citation_hit": false,
+      "faithfulness": null,
+      "latency_ms": 12934.81
+    },
+    {
+      "id": "qa-045",
+      "in_scope": true,
+      "expected_doc": "workspace_roles_rbac.md",
+      "retrieved_docs": [
+        "workspace_roles_rbac.md",
+        "data_privacy_gdpr_exports.md",
+        "data_privacy_gdpr_exports.md",
+        "enterprise_sso_saml.md",
+        "sla_and_incident_response.md"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 0.2,
+      "mrr": 1.0,
+      "refused": false,
+      "cited_docs": [
+        "workspace_roles_rbac.md",
+        "data_privacy_gdpr_exports.md",
+        "data_privacy_gdpr_exports.md",
+        "enterprise_sso_saml.md",
+        "sla_and_incident_response.md"
+      ],
+      "citation_hit": true,
+      "faithfulness": 0.4338,
+      "latency_ms": 17732.25
+    },
+    {
+      "id": "qa-046",
+      "in_scope": true,
+      "expected_doc": "workspace_roles_rbac.md",
+      "retrieved_docs": [
+        "workspace_roles_rbac.md",
+        "workspace_roles_rbac.md",
+        "workspace_roles_rbac.md",
+        "data_privacy_gdpr_exports.md",
+        "enterprise_sso_saml.md"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 0.6,
+      "mrr": 1.0,
+      "refused": false,
+      "cited_docs": [
+        "workspace_roles_rbac.md",
+        "workspace_roles_rbac.md"
+      ],
+      "citation_hit": true,
+      "faithfulness": 0.4397,
+      "latency_ms": 22042.5
+    },
+    {
+      "id": "qa-047",
+      "in_scope": true,
+      "expected_doc": "workspace_roles_rbac.md",
+      "retrieved_docs": [
+        "workspace_roles_rbac.md",
+        "workspace_roles_rbac.md",
+        "enterprise_sso_saml.md",
+        "workspace_roles_rbac.md",
+        "workspace_roles_rbac.md"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 0.8,
+      "mrr": 1.0,
+      "refused": false,
+      "cited_docs": [
+        "workspace_roles_rbac.md",
+        "workspace_roles_rbac.md",
+        "enterprise_sso_saml.md",
+        "workspace_roles_rbac.md",
+        "workspace_roles_rbac.md"
+      ],
+      "citation_hit": true,
+      "faithfulness": 0.9953,
+      "latency_ms": 10956.67
+    },
+    {
+      "id": "qa-048",
+      "in_scope": true,
+      "expected_doc": "workspace_roles_rbac.md",
+      "retrieved_docs": [
+        "workspace_roles_rbac.md",
+        "workspace_roles_rbac.md",
+        "data_privacy_gdpr_exports.md",
+        "workspace_roles_rbac.md",
+        "troubleshooting_and_exports.md"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 0.6,
+      "mrr": 1.0,
+      "refused": true,
+      "cited_docs": [],
+      "citation_hit": false,
+      "faithfulness": null,
+      "latency_ms": 4880.74
+    },
+    {
+      "id": "qa-049",
+      "in_scope": false,
+      "expected_doc": null,
+      "refused": true,
+      "cited_docs": [],
+      "latency_ms": 5149.55
+    },
+    {
+      "id": "qa-050",
+      "in_scope": true,
+      "expected_doc": "troubleshooting_and_exports.md",
+      "retrieved_docs": [
+        "troubleshooting_and_exports.md",
+        "troubleshooting_and_exports.md",
+        "api_rate_limits_webhooks.md",
+        "troubleshooting_and_exports.md",
+        "troubleshooting_and_exports.md"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 0.8,
+      "mrr": 1.0,
+      "refused": false,
+      "cited_docs": [
+        "troubleshooting_and_exports.md",
+        "troubleshooting_and_exports.md"
+      ],
+      "citation_hit": true,
+      "faithfulness": 0.5002,
+      "latency_ms": 22484.89
+    },
+    {
+      "id": "qa-051",
+      "in_scope": true,
+      "expected_doc": "troubleshooting_and_exports.md",
+      "retrieved_docs": [
+        "troubleshooting_and_exports.md",
+        "troubleshooting_and_exports.md",
+        "troubleshooting_and_exports.md",
+        "troubleshooting_and_exports.md",
+        "troubleshooting_and_exports.md"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr": 1.0,
+      "refused": false,
+      "cited_docs": [
+        "troubleshooting_and_exports.md",
+        "troubleshooting_and_exports.md",
+        "troubleshooting_and_exports.md",
+        "troubleshooting_and_exports.md",
+        "troubleshooting_and_exports.md"
+      ],
+      "citation_hit": true,
+      "faithfulness": 0.5788,
+      "latency_ms": 75839.3
+    },
+    {
+      "id": "qa-052",
+      "in_scope": true,
+      "expected_doc": "troubleshooting_and_exports.md",
+      "retrieved_docs": [
+        "troubleshooting_and_exports.md",
+        "troubleshooting_and_exports.md",
+        "troubleshooting_and_exports.md",
+        "troubleshooting_and_exports.md",
+        "troubleshooting_and_exports.md"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr": 1.0,
+      "refused": false,
+      "cited_docs": [
+        "troubleshooting_and_exports.md",
+        "troubleshooting_and_exports.md",
+        "troubleshooting_and_exports.md"
+      ],
+      "citation_hit": true,
+      "faithfulness": 0.4648,
+      "latency_ms": 12769.09
+    },
+    {
+      "id": "qa-053",
+      "in_scope": true,
+      "expected_doc": "troubleshooting_and_exports.md",
+      "retrieved_docs": [
+        "troubleshooting_and_exports.md",
+        "troubleshooting_and_exports.md",
+        "sla_and_incident_response.md",
+        "troubleshooting_and_exports.md",
+        "workspace_roles_rbac.md"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 0.6,
+      "mrr": 1.0,
+      "refused": false,
+      "cited_docs": [
+        "troubleshooting_and_exports.md",
+        "troubleshooting_and_exports.md",
+        "sla_and_incident_response.md"
+      ],
+      "citation_hit": true,
+      "faithfulness": 0.9754,
+      "latency_ms": 25002.07
+    },
+    {
+      "id": "qa-054",
+      "in_scope": true,
+      "expected_doc": "troubleshooting_and_exports.md",
+      "retrieved_docs": [
+        "troubleshooting_and_exports.md",
+        "data_privacy_gdpr_exports.md",
+        "troubleshooting_and_exports.md",
+        "data_privacy_gdpr_exports.md",
+        "sla_and_incident_response.md"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 0.4,
+      "mrr": 1.0,
+      "refused": false,
+      "cited_docs": [
+        "troubleshooting_and_exports.md"
+      ],
+      "citation_hit": true,
+      "faithfulness": 0.7868,
+      "latency_ms": 7306.17
+    },
+    {
+      "id": "qa-055",
+      "in_scope": false,
+      "expected_doc": null,
+      "refused": true,
+      "cited_docs": [],
+      "latency_ms": 4919.22
+    },
+    {
+      "id": "qa-056",
+      "in_scope": true,
+      "expected_doc": "troubleshooting_and_exports.md",
+      "retrieved_docs": [
+        "troubleshooting_and_exports.md",
+        "troubleshooting_and_exports.md",
+        "troubleshooting_and_exports.md",
+        "troubleshooting_and_exports.md",
+        "troubleshooting_and_exports.md"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr": 1.0,
+      "refused": false,
+      "cited_docs": [
+        "troubleshooting_and_exports.md",
+        "troubleshooting_and_exports.md",
+        "troubleshooting_and_exports.md",
+        "troubleshooting_and_exports.md",
+        "troubleshooting_and_exports.md"
+      ],
+      "citation_hit": true,
+      "faithfulness": 0.9119,
+      "latency_ms": 76558.26
+    },
+    {
+      "id": "qa-057",
+      "in_scope": true,
+      "expected_doc": "troubleshooting_and_exports.md",
+      "retrieved_docs": [
+        "troubleshooting_and_exports.md",
+        "troubleshooting_and_exports.md",
+        "troubleshooting_and_exports.md",
+        "data_privacy_gdpr_exports.md",
+        "data_privacy_gdpr_exports.md"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 0.6,
+      "mrr": 1.0,
+      "refused": true,
+      "cited_docs": [],
+      "citation_hit": false,
+      "faithfulness": null,
+      "latency_ms": 6812.7
+    },
+    {
+      "id": "qa-058",
+      "in_scope": true,
+      "expected_doc": "billing_and_refunds.md",
+      "retrieved_docs": [
+        "billing_and_refunds.md",
+        "billing_and_refunds.md",
+        "billing_and_refunds.md",
+        "sla_and_incident_response.md",
+        "billing_and_refunds.md"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 0.8,
+      "mrr": 1.0,
+      "refused": false,
+      "cited_docs": [
+        "billing_and_refunds.md",
+        "billing_and_refunds.md",
+        "billing_and_refunds.md",
+        "sla_and_incident_response.md",
+        "billing_and_refunds.md"
+      ],
+      "citation_hit": true,
+      "faithfulness": 0.5694,
+      "latency_ms": 7309.74
+    },
+    {
+      "id": "qa-059",
+      "in_scope": true,
+      "expected_doc": "billing_and_refunds.md",
+      "retrieved_docs": [
+        "billing_and_refunds.md",
+        "billing_and_refunds.md",
+        "billing_and_refunds.md",
+        "billing_and_refunds.md",
+        "billing_and_refunds.md"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 1.0,
+      "mrr": 1.0,
+      "refused": true,
+      "cited_docs": [],
+      "citation_hit": false,
+      "faithfulness": null,
+      "latency_ms": 5011.46
+    },
+    {
+      "id": "qa-060",
+      "in_scope": false,
+      "expected_doc": null,
+      "refused": true,
+      "cited_docs": [],
+      "latency_ms": 45532.26
+    },
+    {
+      "id": "qa-061",
+      "in_scope": true,
+      "expected_doc": "enterprise_sso_saml.md",
+      "retrieved_docs": [
+        "enterprise_sso_saml.md",
+        "enterprise_sso_saml.md",
+        "workspace_roles_rbac.md",
+        "enterprise_sso_saml.md",
+        "workspace_roles_rbac.md"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 0.6,
+      "mrr": 1.0,
+      "refused": true,
+      "cited_docs": [],
+      "citation_hit": false,
+      "faithfulness": null,
+      "latency_ms": 13307.56
+    },
+    {
+      "id": "qa-062",
+      "in_scope": true,
+      "expected_doc": "troubleshooting_and_exports.md",
+      "retrieved_docs": [
+        "troubleshooting_and_exports.md",
+        "api_rate_limits_webhooks.md",
+        "troubleshooting_and_exports.md",
+        "billing_and_refunds.md",
+        "api_rate_limits_webhooks.md"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 0.4,
+      "mrr": 1.0,
+      "refused": true,
+      "cited_docs": [],
+      "citation_hit": false,
+      "faithfulness": null,
+      "latency_ms": 6159.66
+    },
+    {
+      "id": "qa-063",
+      "in_scope": true,
+      "expected_doc": "api_rate_limits_webhooks.md",
+      "retrieved_docs": [
+        "api_rate_limits_webhooks.md",
+        "api_rate_limits_webhooks.md",
+        "api_rate_limits_webhooks.md",
+        "api_rate_limits_webhooks.md",
+        "troubleshooting_and_exports.md"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 0.8,
+      "mrr": 1.0,
+      "refused": false,
+      "cited_docs": [
+        "api_rate_limits_webhooks.md",
+        "api_rate_limits_webhooks.md",
+        "api_rate_limits_webhooks.md",
+        "api_rate_limits_webhooks.md",
+        "troubleshooting_and_exports.md"
+      ],
+      "citation_hit": true,
+      "faithfulness": 0.0417,
+      "latency_ms": 26348.15
+    },
+    {
+      "id": "qa-064",
+      "in_scope": true,
+      "expected_doc": "enterprise_sso_saml.md",
+      "retrieved_docs": [
+        "enterprise_sso_saml.md",
+        "enterprise_sso_saml.md",
+        "data_privacy_gdpr_exports.md",
+        "enterprise_sso_saml.md",
+        "enterprise_sso_saml.md"
+      ],
+      "recall_at_5": 1.0,
+      "precision_at_5": 0.8,
+      "mrr": 1.0,
+      "refused": true,
+      "cited_docs": [],
+      "citation_hit": false,
+      "faithfulness": null,
+      "latency_ms": 10158.48
+    }
+  ]
+}

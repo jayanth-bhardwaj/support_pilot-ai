@@ -1,0 +1,28 @@
+# Virtual environments
+.venv/
+venv/
+
+# Local Hugging Face cache
+.hf_cache/
+
+# Uploaded runtime data
+data/uploads/
+
+# Python caches & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Environment files
+.env
+.env.local
+
+# Frontend dependencies & build outputs
+ui/node_modules/
+ui/dist/

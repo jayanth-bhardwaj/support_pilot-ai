@@ -1,0 +1,66 @@
+{
+  "dataset": "evaluation/data/tickets_dataset.jsonl",
+  "total_samples": 180,
+  "train_samples": 126,
+  "test_samples": 54,
+  "sklearn": {
+    "per_field": {
+      "category": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0
+      },
+      "priority": {
+        "accuracy": 0.9444,
+        "macro_f1": 0.9282
+      },
+      "sentiment": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0
+      },
+      "intent": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0
+      },
+      "department": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0
+      }
+    },
+    "mean_accuracy": 0.9889,
+    "mean_macro_f1": 0.9856,
+    "avg_latency_ms": 2.67,
+    "p95_latency_ms": 4.28
+  },
+  "llm": {
+    "per_field": {
+      "category": {
+        "accuracy": 0.3519,
+        "macro_f1": 0.3346
+      },
+      "priority": {
+        "accuracy": 0.1296,
+        "macro_f1": 0.066
+      },
+      "sentiment": {
+        "accuracy": 0.0741,
+        "macro_f1": 0.0598
+      },
+      "intent": {
+        "accuracy": 0.2778,
+        "macro_f1": 0.2962
+      },
+      "department": {
+        "accuracy": 0.2222,
+        "macro_f1": 0.2327
+      }
+    },
+    "mean_accuracy": 0.2111,
+    "mean_macro_f1": 0.1979,
+    "avg_latency_ms": 13936.22,
+    "p95_latency_ms": 23946.69,
+    "provider": "hf",
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "parse_failures": 11,
+    "valid_json_rate": 0.7963
+  }
+}
